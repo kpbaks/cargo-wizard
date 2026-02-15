@@ -312,6 +312,7 @@ impl KnownCargoOptions {
                 MetadataBuilder::default()
                     .string(&linker_description("lld", "LLD"), "lld")
                     .string(&linker_description("mold", "MOLD"), "mold")
+                    .string(&linker_description("wild", "WILD"), "wild")
                     .requires_unix()
                     .on_applied(|value| {
                         if let TomlValue::String(linker) = value {
